@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/loups-garous-thiercelieux/static/css/main.0c50bae7.css",
+    "main.js": "/loups-garous-thiercelieux/static/js/main.c8158967.js",
+    "static/js/453.5836f070.chunk.js": "/loups-garous-thiercelieux/static/js/453.5836f070.chunk.js",
+    "static/media/villageois.jpg": "/loups-garous-thiercelieux/static/media/villageois.98578f086693a264c690.jpg",
+    "index.html": "/loups-garous-thiercelieux/index.html",
+    "main.0c50bae7.css.map": "/loups-garous-thiercelieux/static/css/main.0c50bae7.css.map",
+    "main.c8158967.js.map": "/loups-garous-thiercelieux/static/js/main.c8158967.js.map",
+    "453.5836f070.chunk.js.map": "/loups-garous-thiercelieux/static/js/453.5836f070.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0c50bae7.css",
+    "static/js/main.c8158967.js"
+  ]
+}
